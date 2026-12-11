@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎀 English Wajib Study Guide | Syareski Amelia Ilham</title>
+  <style>
+    :root {
+      --primary: #9d174d;
+      --pink: #db2777;
+      --soft: #fce7f3;
+      --bg: #fff5f7;
+      --text: #2d1a22;
+      --muted: #6e4e5b;
+      --border: #fbcfe8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { background: var(--bg); background-image: radial-gradient(#fbcfe8 1.2px, transparent 1.2px); background-size: 20px 20px; color: var(--text); line-height: 1.6; }
+    nav { background: #fff; border-bottom: 2px dashed var(--border); position: sticky; top: 0; z-index: 99; padding: 0.8rem 1rem; box-shadow: 0 2px 10px rgba(157,23,77,0.06); }
+    .nav-wrap { max-width: 1050px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.6rem; }
+    .brand { font-weight: 800; color: var(--primary); font-size: 1.1rem; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .nav-btn { background: var(--soft); color: var(--primary); border: 1px solid var(--border); padding: 0.45rem 0.9rem; border-radius: 999px; font-weight: 700; font-size: 0.85rem; cursor: pointer; }
+    .nav-btn.active, .nav-btn:hover { background: var(--pink); color: #fff; }
+    .hero { background: linear-gradient(135deg, #fdf2f8, #fbcfe8); border-bottom: 2px dashed #f9a8d4; padding: 2.5rem 1rem; text-align: center; }
+    .hero-box { max-width: 820px; margin: auto; background: #fff; border: 2px solid #f9a8d4; border-radius: 22px; padding: 1.75rem 1.25rem; box-shadow: 0 8px 20px rgba(157,23,77,0.07); }
+    .ribbon { color: var(--pink); letter-spacing: 4px; font-size: 1.1rem; margin-bottom: 0.4rem; }
+    .badge { display: inline-block; background: var(--pink); color: #fff; padding: 0.3rem 0.9rem; border-radius: 999px; font-size: 0.8rem; font-weight: 700; margin-bottom: 0.75rem; }
+    .hero h1 { color: var(--primary); font-size: 1.85rem; margin-bottom: 0.5rem; }
+    .hero p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem; }
+    .info-grid { background: #fff5f7; border: 1.5px dashed #f472b6; border-radius: 14px; padding: 1rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem; text-align: left; }
+    .info-grid small { display: block; font-size: 0.7rem; text-transform: uppercase; color: var(--pink); font-weight: 700; }
+    .info-grid strong { color: var(--primary); font-size: 0.95rem; }
+    main { max-width: 1050px; margin: 1.75rem auto; padding: 0 1rem; }
+    .sec { display: none; }
+    .sec.active { display: block; }
+    .sec-head { background: #fff; border: 1.5px solid var(--border); border-left: 6px solid var(--pink); border-radius: 14px; padding: 1rem 1.25rem; margin-bottom: 1.25rem; }
+    .sec-head h2 { color: var(--primary); font-size: 1.5rem; }
+    .sec-head p { color: var(--muted); font-size: 0.9rem; }
+    .card { background: #fff; border: 1.5px solid var(--border); border-radius: 16px; padding: 1.3rem; margin-bottom: 1.3rem; }
+    .card h3 { color: var(--primary); font-size: 1.2rem; margin-bottom: 0.75rem; padding-bottom: 0.4rem; border-bottom: 1.5px dashed var(--border); }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.85rem; margin-top: 0.75rem; }
+    .box { background: #fff5f7; border: 1px solid var(--border); padding: 0.9rem; border-radius: 12px; font-size: 0.92rem; }
+    .g-block { border: 1.5px solid var(--border); border-radius: 12px; padding: 1rem; margin-bottom: 1rem; background: #fffafc; }
+    .g-title { font-weight: 800; color: var(--primary); font-size: 1.05rem; margin-bottom: 0.4rem; }
+    .f-box { background: #fdf2f8; border-left: 4px solid var(--pink); padding: 0.6rem 0.8rem; border-radius: 8px; font-size: 0.86rem; }
+    .tm { background: #fff1f2; border: 1px dashed #fb7185; padding: 0.55rem 0.8rem; border-radius: 8px; font-size: 0.86rem; margin: 0.75rem 0; color: #881337; }
+    ul, ol { padding-left: 1.25rem; font-size: 0.92rem; }
+    li { margin-bottom: 0.35rem; }
+    .tbl-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { padding: 0.65rem 0.8rem; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: #fce7f3; color: var(--primary); }
+    tr:nth-child(even) { background: #fff9fb; }
+    .vw { font-weight: 700; color: var(--primary); }
+    .q-item { border: 1.5px solid var(--border); border-radius: 14px; padding: 1rem; margin-bottom: 1rem; }
+    .q-tag { background: #fce7f3; color: var(--primary); font-size: 0.74rem; font-weight: 700; padding: 0.2rem 0.65rem; border-radius: 999px; display: inline-block; margin-bottom: 0.4rem; }
+    .q-opt label { display: block; padding: 0.5rem 0.75rem; margin: 0.35rem 0; border: 1px solid var(--border); border-radius: 8px; cursor: pointer; font-size: 0.92rem; }
+    .q-opt label:hover { background: #fdf2f8; }
+    .fb { margin-top: 0.5rem; font-size: 0.88rem; font-weight: 600; padding: 0.5rem 0.75rem; border-radius: 8px; display: none; }
+    .fb.ok { display: block; background: #dcfce7; color: #15803d; }
+    .fb.no { display: block; background: #ffe4e6; color: #be123c; }
+    .btn { background: var(--pink); color: #fff; border: none; padding: 0.65rem 1.3rem; border-radius: 999px; font-weight: 700; cursor: pointer; margin-top: 0.6rem; font-size: 0.92rem; }
+    .btn2 { background: #fce7f3; color: var(--primary); border: 1px solid #f9a8d4; padding: 0.65rem 1.1rem; border-radius: 999px; font-weight: 700; cursor: pointer; margin-left: 0.4rem; font-size: 0.92rem; }
+    #score { font-weight: 800; padding: 0.55rem 1rem; border-radius: 999px; background: #fdf2f8; border: 2px solid var(--pink); color: var(--primary); display: none; margin-top: 0.75rem; }
+    footer { text-align: center; padding: 1.5rem 1rem; color: var(--muted); font-size: 0.88rem; background: #fff; border-top: 2px dashed var(--border); margin-top: 2rem; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-wrap">
+      <div class="brand">🎀 English Wajib Ribbon</div>
+      <div class="nav-links">
+        <button class="nav-btn active" onclick="showTab('home', this)">🎀 Home</button>
+        <button class="nav-btn" onclick="showTab('u1', this)">📖 Unit 1: Big Decisions</button>
+        <button class="nav-btn" onclick="showTab('u2', this)">📖 Unit 2: A Hard Life</button>
+        <button class="nav-btn" onclick="showTab('qz', this)">✨ Quiz (10 Qs)</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-box">
+      <div class="ribbon">🎀 ⋅ ˚̣- : ✧ : – ⭒ 🎀 ⭒ – : ✧ : -˚̣⋅ 🎀</div>
+      <span class="badge">Interactive Digital Study Guide</span>
+      <h1>Bahasa Inggris Wajib: Unit 1 &amp; Unit 2</h1>
+      <p>Complete grammar formulas, key vocabulary lists, and interactive practice questions based on the English Wajib textbook.</p>
+      <div class="info-grid">
+        <div><small>Student Name</small><strong>Syareski Amelia Ilham</strong></div>
+        <div><small>Class</small><strong>X.4</strong></div>
+        <div><small>School</small><strong>SMA IT Al Ittihad</strong></div>
+        <div><small>Subject</small><strong>Bahasa Inggris Wajib</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="sec active">
+      <div class="sec-head">
+        <h2>🎀 Welcome to Your Digital Study Guide</h2>
+        <p>Select a module below or use the navigation menu above to study Unit 1, Unit 2, and take the quiz.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>🎀 Unit 1: Big Decisions</h3>
+          <p>Covers life choices after school, New Year's resolutions, managing stress, Present Tenses (review), Future Tenses (review), and 12 key vocabulary items.</p>
+          <button class="btn" onclick="showTab('u1', document.querySelectorAll('.nav-btn')[1])">Explore Unit 1 &rarr;</button>
+        </div>
+        <div class="card">
+          <h3>🎀 Unit 2: A Hard Life</h3>
+          <p>Covers historical struggles (The Slave Trade), history of bathing in the UK, climate solutions, Narrative Tenses (review), <em>used to / would</em>, and 12 key vocabulary items.</p>
+          <button class="btn" onclick="showTab('u2', document.querySelectorAll('.nav-btn')[2])">Explore Unit 2 &rarr;</button>
+        </div>
+        <div class="card">
+          <h3>✨ Interactive Practice Quiz</h3>
+          <p>Test your knowledge with 10 multiple-choice questions (5 from Unit 1 and 5 from Unit 2) with instant feedback and score calculation.</p>
+          <button class="btn" onclick="showTab('qz', document.querySelectorAll('.nav-btn')[3])">Start Quiz &rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="u1" class="sec">
+      <div class="sec-head">
+        <h2>🎀 Unit 1: Big Decisions</h2>
+        <p>Textbook Pages 12–19 &bull; Life Choices, Resolutions, Future Plans &amp; Stress Management</p>
+      </div>
+
+      <div class="card">
+        <h3>🌸 1. Topic &amp; Theme Overview</h3>
+        <p><strong>Unit 1 (Big Decisions)</strong> discusses important decisions after finishing school, setting positive resolutions, and managing daily stress.</p>
+        <div class="grid-2">
+          <div class="box"><strong>📖 Reading Focus:</strong> Forum <em>"What next?"</em> (gap years, university, career) and <em>"Before I Settle Down — A List"</em> (goals before age 30/40).</div>
+          <div class="box"><strong>💬 Communicative Focus:</strong> Expressing dissatisfaction (<em>"I'm not happy with...", "The problem is...", "If I'm honest...", "My parents are always..."</em>).</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>🎀 2. Grammar Focus</h3>
+        <div class="g-block">
